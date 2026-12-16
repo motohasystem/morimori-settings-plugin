@@ -1,0 +1,19 @@
+<div id="mm-root" class="mm-root">
+  <h2 class="mm-title">設定もりもりプラグイン</h2>
+  <p class="mm-lead">設定は全部で <strong id="mm-total"></strong> 項目。いま <strong id="mm-filled"></strong> 項目が入力されています。</p>
+  <p class="mm-note">デモ用プラグインです。動作に影響するのは「1. 帯の表示」だけで、ほかの項目は保存されるだけです。</p>
+
+  <div class="mm-tools">
+    <button type="button" id="mm-fill" class="mm-button">デモ用の値を全部入れる</button>
+    <button type="button" id="mm-clear" class="mm-button">全部クリア</button>
+  </div>
+
+  <form id="mm-form" novalidate>
+    <div id="mm-sections"></div>
+    <div class="mm-actions">
+      <button type="button" id="mm-cancel" class="mm-button">キャンセル</button>
+      <button type="submit" id="mm-save" class="mm-button mm-button-primary">保存</button>
+    </div>
+    <p id="mm-error" class="mm-error" role="alert"></p>
+  </form>
+</div>

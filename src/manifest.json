@@ -1,0 +1,24 @@
+{
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "name": {
+    "ja": "設定もりもりプラグイン",
+    "en": "Morimori Settings Plugin"
+  },
+  "description": {
+    "ja": "kinToysのデモ用。設定項目が141個あり、設定の状態を一覧画面の帯に表示します。",
+    "en": "Demo plugin for kinToys. It has 141 settings and shows its status on the list view."
+  },
+  "icon": "image/icon.png",
+  "desktop": {
+    "js": ["js/desktop.js"],
+    "css": []
+  },
+  "config": {
+    "html": "html/config.html",
+    "js": ["js/config.js"],
+    "css": ["css/config.css"],
+    "required_params": []
+  }
+}

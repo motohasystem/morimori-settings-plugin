@@ -1,0 +1,28 @@
+.mm-root { max-width: 1080px; padding: 8px 16px 48px; color: #333; font-size: 14px; }
+.mm-root *, .mm-root *::before { box-sizing: border-box; }
+.mm-title { margin: 0 0 8px; font-size: 22px; }
+.mm-lead { margin: 0 0 4px; }
+.mm-lead strong { color: #c05a00; font-size: 18px; }
+.mm-note { margin: 0 0 16px; color: #666; font-size: 13px; }
+.mm-tools, .mm-actions { display: flex; gap: 12px; margin: 16px 0; }
+.mm-button { min-height: 40px; padding: 8px 20px; border: 1px solid #c5c9cc; border-radius: 4px; background: #f7f9fa; color: #333; font: inherit; cursor: pointer; }
+.mm-button:hover { background: #e9eef0; }
+.mm-button-primary { border-color: #2f7fc1; background: #3498db; color: #fff; font-weight: bold; }
+.mm-button-primary:hover { background: #2f7fc1; }
+.mm-section { margin: 0 0 20px; padding: 12px 16px 16px; border: 1px solid #d8dde0; border-radius: 6px; background: #fff; }
+.mm-section h3 { margin: 0 0 12px; padding-left: 10px; border-left: 5px solid #f0822a; font-size: 16px; }
+.mm-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 16px; }
+.mm-field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.mm-label { font-size: 13px; font-weight: bold; }
+.mm-field input:not([type="checkbox"]), .mm-field select, .mm-field textarea, .mm-table input {
+  width: 100%; min-height: 34px; padding: 6px 8px; border: 1px solid #c5c9cc; border-radius: 3px; background: #fff; color: #333; font: inherit;
+}
+.mm-field textarea { min-height: 68px; resize: vertical; }
+.mm-check { display: flex; align-items: center; gap: 8px; min-height: 34px; }
+.mm-color { display: flex; gap: 8px; }
+.mm-swatch { flex: 0 0 34px; height: 34px; border: 1px solid #c5c9cc; border-radius: 3px; }
+.mm-table { width: 100%; border-collapse: collapse; }
+.mm-table th, .mm-table td { padding: 4px 6px; border: 1px solid #d8dde0; text-align: left; }
+.mm-table th { background: #f3f5f6; font-size: 13px; }
+.mm-table .mm-no { width: 44px; text-align: center; }
+.mm-error { color: #c0392b; font-weight: bold; }
