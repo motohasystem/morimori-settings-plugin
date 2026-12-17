@@ -316,7 +316,7 @@
     event.preventDefault();
     const message = validate();
     $('mm-error').textContent = message;
-    // コールバックを渡さないと、保存後に kintone がプラグイン一覧へ戻してくれる
+    // コールバックを渡さないと、保存後に Kintone がプラグイン一覧へ戻してくれる
     if (!message) kintone.plugin.app.setConfig(collect());
   });
 })(kintone.$PLUGIN_ID);

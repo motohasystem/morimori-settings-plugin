@@ -1,6 +1,6 @@
 # 設定もりもりプラグイン
 
-設定項目が141個ある、デモ用の kintone プラグインです。
+設定項目が141個ある、デモ用の Kintone プラグインです。
 Chrome拡張 [kinToys](https://kintoys.app/) の「プラグイン設定を持ち運ぶ」機能を試すために作りました。
 
 ## できること
@@ -15,10 +15,10 @@ Chrome拡張 [kinToys](https://kintoys.app/) の「プラグイン設定を持�
 ## インストール
 
 1. [Releases](https://github.com/motohasystem/morimori-settings-plugin/releases/latest) から `plugin.zip` をダウンロードします。展開はしません。
-2. kintone システム管理の「プラグイン」で、`plugin.zip` を読み込みます。
+2. Kintone システム管理の「プラグイン」で、`plugin.zip` を読み込みます。
 3. 使いたいアプリの設定で「プラグイン」を開き、このプラグインを追加します。
 
-プラグインの読み込みには、kintone のシステム管理権限が必要です。
+プラグインの読み込みには、Kintone のシステム管理権限が必要です。
 
 ## kinToys で設定を持ち運ぶ
 
